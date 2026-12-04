@@ -1,0 +1,6 @@
+sim/*.vvp
+sim/*.vcd
+sim/*.svg
+obj_dir/
+rtl/and1.sv
+tb/tb_and1.sv
