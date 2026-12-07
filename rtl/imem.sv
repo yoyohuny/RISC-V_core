@@ -1,4 +1,4 @@
-module imem #(parameter int DEPTH = 64, parameter string INIT_FILE = "prog/test1.hex")(
+module imem #(parameter DEPTH = 64, parameter INIT_FILE = "prog/test1.hex")(
     output logic [31:0] rd,
     input logic [31:0] a, 
     input clk

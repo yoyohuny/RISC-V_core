@@ -1,5 +1,5 @@
     module dmem #(parameter logic SYNC_READ = 0, parameter INIT_FILE = "", parameter int DEPTH = 64) ( 
-        input logic clk, we, re, 
+        input logic clk, we, re,    
         input logic [31:0] ad,
         output logic [31:0] read_port,
         input logic [31:0] write_port);
