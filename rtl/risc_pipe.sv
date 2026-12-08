@@ -1,4 +1,4 @@
-module risc_pipe #(parameter INIT_FILE = "prog/test1.hex")(input logic clk, reset, output logic [31:0] PC, instr, WriteData, DataAddr,
+module risc_pipe #(parameter INIT_FILE = "prog/test_nops.hex")(input logic clk, reset, output logic [31:0] PC, instr, WriteData, DataAddr,
  output logic MemWrite);
 logic [31:0] imm_next, reg_read2, SrcADE, reg_read2EM, reg_read2DE, Result, mem_read, mem_readEW, ImmExt,ImmExtDE, SrcA, SrcB, ALUResult, ALUResultEM, ALUResultMW, instrFD, instrDE, instrEM, instrMW;
 logic RegWrite, ALUSrc, Zero, MemWriteD;
